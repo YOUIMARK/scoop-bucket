@@ -1,6 +1,6 @@
 {
     "version": "2.0.24-next",
-    "description": "DeepSeek Harness 第三方 Desktop（Next）",
+    "description": "Third-party DeepSeek Harness desktop client (Next channel).",
     "homepage": "https://github.com/anywhere-labs/dsh-desktop",
     "license": "MIT",
     "architecture": {
@@ -10,8 +10,8 @@
         }
     },
     "pre_install": [
-        "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-        "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
+        "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
+        "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\Uninstall*\", \"$dir\\*.nsi\" -Force -Recurse -ErrorAction SilentlyContinue"
     ],
     "shortcuts": [
         [
