@@ -18,8 +18,8 @@
     },
     "installer": {
         "script": [
-            "Get-Item -Path \"$dir\\`$PLUGINSDIR\\app*.7z\" | Expand-7zipArchive -DestinationPath \"$dir\"",
-            "Remove-Item -Path \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -Force"
+            "Get-Item -Path \"$dir\\`$PLUGINSDIR\\app*.7z\" | Expand-7zipArchive -DestinationPath \"$dir\" -Removal",
+            "Remove-Item -Path \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\Uninstall*\" -Force -Recurse -ErrorAction SilentlyContinue"
         ]
     },
     "post_install": [
@@ -45,6 +45,9 @@
             "arm64": {
                 "url": "https://github.com/zai-org/ZCode/releases/download/v$version/ZCode-$version-win-arm64.exe#/dl.7z"
             }
+        },
+        "hash": {
+            "mode": "github"
         }
     }
 }
