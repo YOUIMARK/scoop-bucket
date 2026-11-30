@@ -1,6 +1,7 @@
 *~
 ._*
 /checkver*
+/.tmp/
 .idea
 *.iml
 .vscode
