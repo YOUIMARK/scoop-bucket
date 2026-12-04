@@ -1,5 +1,5 @@
 {
-    "version": "1.2.35",
+    "version": "1.2.36",
     "description": "A desktop client for watching Hongguo short dramas.",
     "homepage": "https://github.com/yangbin1322/hongguo-player",
     "license": "Freeware",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.35/hongguo-v1.2.35-windows-amd64.zip",
-            "hash": "1bab74d600a62c34e1f5f7fb01182c79edaf3bdb9db0afdd803e57e55a2da97f"
+            "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.36/hongguo-v1.2.36-windows-amd64.zip",
+            "hash": "8d97caa6b0da0040b636d0f3441bf1bd4d7692a80e2b6df2084a74b90686fa36"
         }
     },
     "shortcuts": [
