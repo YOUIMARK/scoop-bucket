@@ -1,12 +1,12 @@
 {
-    "version": "1.15.3",
+    "version": "1.15.4",
     "description": "An open-source desktop client for Hongguo short dramas.",
     "homepage": "https://github.com/zfdang/hongguo-open-player",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zfdang/hongguo-open-player/releases/download/v1.15.3/hongguo-open-player-1.15.3-win-x64.zip",
-            "hash": "7fe9e5490869f09d5d8661ebf71e86f7f00c1a808ad45d25c4823fc67944bda2"
+            "url": "https://github.com/zfdang/hongguo-open-player/releases/download/v1.15.4/hongguo-open-player-1.15.4-win-x64.zip",
+            "hash": "10a65e47b506f6d34c2c642bb16dd246baa4d24808f2249e1778b433e572eaa2"
         }
     },
     "shortcuts": [
