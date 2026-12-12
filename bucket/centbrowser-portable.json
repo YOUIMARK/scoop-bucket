@@ -1,5 +1,5 @@
 {
-    "version": "5.3.1184.69",
+    "version": "5.3.1184.76",
     "description": "A Chromium-based web browser with many built-in features.",
     "homepage": "https://www.centbrowser.cn/",
     "license": "Freeware",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://static.centbrowser.cn/win_stable/5.3.1184.69/centbrowser_5.3.1184.69_x64_portable.exe#/dl.7z",
-            "hash": "624e060ffe05f78688255a1fe596c45c6c90d0cd9a908fd1288a34439a7279a0"
+            "url": "https://static.centbrowser.cn/win_stable/5.3.1184.76/centbrowser_5.3.1184.76_x64_portable.exe#/dl.7z",
+            "hash": "65d21b6c7322b92ea7416dc5ec1466bcd2ec02574d61d3073d31b5a6dea6605c"
         },
         "32bit": {
-            "url": "https://static.centbrowser.cn/win_stable/5.3.1184.69/centbrowser_5.3.1184.69_portable.exe#/dl.7z",
-            "hash": "a5a8b2d36df89e2eb1516b9aeb694e8c7981f92dbd1b19dc79b7e1fc5a712d23"
+            "url": "https://static.centbrowser.cn/win_stable/5.3.1184.76/centbrowser_5.3.1184.76_portable.exe#/dl.7z",
+            "hash": "6c4da905414a018be738c397e0b73ff97a81e67ddfacbb25b74db392ab6e0b18"
         }
     },
     "shortcuts": [
