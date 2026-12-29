@@ -25,8 +25,7 @@
             }
         },
         "hash": {
-            "url": "$baseurl/SHA256SUMS.txt",
-            "regex": "$sha256\\s+$basename"
+            "url": "$baseurl/SHA256SUMS.txt"
         }
     }
 }
