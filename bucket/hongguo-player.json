@@ -15,21 +15,16 @@
     },
     "shortcuts": [
         [
-            "红果短剧.exe",
+            "短剧播放器.exe",
             "Hongguo Player"
         ]
     ],
-    "checkver": {
-        "github": "https://github.com/yangbin1322/hongguo-player"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v$version/hongguo-v$version-windows-amd64.zip"
             }
-        },
-        "hash": {
-            "mode": "github"
         }
     }
 }
