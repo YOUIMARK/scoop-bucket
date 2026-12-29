@@ -17,9 +17,7 @@
         ]
     ],
     "persist": "data",
-    "checkver": {
-        "github": "https://github.com/zfdang/hongguo-open-player"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
