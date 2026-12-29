@@ -10,12 +10,12 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.5/AstrBot_4.30.5_windows_amd64_portable.zip",
-            "hash": "826ae6c3cc22609085c30386cf4b7c891291beba310b9ab728f8b4aa0de4152a",
+            "hash": "2fcd136c509da161a71d7439ff2d05ae44731bb24f35a2c141bc0af1c270259a",
             "extract_dir": "AstrBot_4.30.5_windows_amd64_portable"
         },
         "arm64": {
             "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.5/AstrBot_4.30.5_windows_arm64_portable.zip",
-            "hash": "c8b55d0b1393fbbe9eab943f2c09716a2ac87953cfe7213ee24da460552c9a2a",
+            "hash": "e774848824b36896f3157045baf91c3af66eaa478d504d42d50a84941e7c47c3",
             "extract_dir": "AstrBot_4.30.5_windows_arm64_portable"
         }
     },
@@ -25,9 +25,7 @@
             "AstrBot"
         ]
     ],
-    "checkver": {
-        "github": "https://github.com/AstrBotDevs/AstrBot-desktop"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
