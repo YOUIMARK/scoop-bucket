@@ -7,6 +7,10 @@
         "64bit": {
             "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-x64-Portable.zip",
             "hash": "c9ec4ffc90adaf7888a6b2615179ff906e0406ed6729b8ece82964211ca88ff2"
+        },
+        "arm64": {
+            "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-arm64-Portable.zip",
+            "hash": "273d8e61022c11b64decd9e8400140eab36951d1a39891b3bc6aa82bff6da7da"
         }
     },
     "shortcuts": [
@@ -23,6 +27,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v$version/DSH-NEXT-$version-x64-Portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v$version/DSH-NEXT-$version-arm64-Portable.zip"
             }
         }
     }
