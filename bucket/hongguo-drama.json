@@ -1,12 +1,12 @@
 {
-    "version": "10.6.2",
+    "version": "10.6.4",
     "description": "A desktop app for browsing, playing, and downloading Hongguo short dramas.",
     "homepage": "https://github.com/jackotom/hongguo-drama",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jackotom/hongguo-drama/releases/download/v10.6.2/hongguo-downloader-10.6.2-win-x64.zip",
-            "hash": "b6b25b1e5ed838013a2f20d068d3453bcf08d44a0b01b5ec548223f917a01cbc"
+            "url": "https://github.com/jackotom/hongguo-drama/releases/download/v10.6.4/hongguo-downloader-10.6.4-win-x64.zip",
+            "hash": "837753cef1c91d56b12c09c4a9643618d15f453941399da4cce0dd8b818e5455"
         }
     },
     "shortcuts": [
