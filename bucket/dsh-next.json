@@ -1,16 +1,16 @@
 {
-    "version": "2.0.29-next",
+    "version": "2.0.31-next",
     "description": "Third-party DeepSeek Harness desktop client (Next channel).",
     "homepage": "https://github.com/anywhere-labs/dsh-desktop",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-x64-Portable.zip",
-            "hash": "c9ec4ffc90adaf7888a6b2615179ff906e0406ed6729b8ece82964211ca88ff2"
+            "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.31-next/DSH-NEXT-2.0.31-next-x64-Portable.zip",
+            "hash": "5f11eae08c78058d4bd6670534beff638cc5b2c9c9a12b6b9f93b83a6c066599"
         },
         "arm64": {
-            "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.29-next/DSH-NEXT-2.0.29-next-arm64-Portable.zip",
-            "hash": "273d8e61022c11b64decd9e8400140eab36951d1a39891b3bc6aa82bff6da7da"
+            "url": "https://github.com/anywhere-labs/dsh-desktop/releases/download/v2.0.31-next/DSH-NEXT-2.0.31-next-arm64-Portable.zip",
+            "hash": "130c71ab0502ce501cae48dde0332265036c3f537ba85daeb8ac8e7586907cfa"
         }
     },
     "shortcuts": [
