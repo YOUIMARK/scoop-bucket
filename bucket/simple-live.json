@@ -1,0 +1,30 @@
+{
+    "version": "1.2.2",
+    "description": "A desktop client for watching live streams from multiple platforms.",
+    "homepage": "https://github.com/xiaoyaocz/simple_live_app",
+    "license": "GPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/1.2.2/simple_live_desktop-1.2.2-windows-x64.zip",
+            "hash": "927611d584d0002bb6cdfd08d7e32df104ab3e24415c3ac087c35615849c1f35"
+        }
+    },
+    "shortcuts": [
+        [
+            "Simple Live.exe",
+            "Simple Live"
+        ]
+    ],
+    "persist": "data",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/xiaoyaocz/simple_live_app/releases/download/$version/simple_live_desktop-$version-windows-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
